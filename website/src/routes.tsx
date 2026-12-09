@@ -9,7 +9,7 @@ import { Profile } from "./components/Profile";
 import { Portfolio } from "./components/Portfolio";
 import { Contact } from "./components/Contact";
 import { Login } from "./components/Login";
-import { SignUp } from "./components/Signup";
+import { SignUp } from "./components/SignUp";
 import { ForgotPassword } from "./components/ForgotPassword";
 import { PrivacyPolicy } from "./components/PrivacyPolicy";
 import { Terms } from "./components/Terms";
